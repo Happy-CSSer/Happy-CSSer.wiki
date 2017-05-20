@@ -2,6 +2,7 @@
 
 * 活動專頁：https://www.facebook.com/HappyCSSer/
 * 歷來活動：https://www.facebook.com/pg/HappyCSSer/events/
+* Gitter 聊天室：https://gitter.im/Happy-CSSer/Happy-CSSer
 * 活動頻率：約兩週一次
 * 活動內容：聚眾玩 CSS
 
